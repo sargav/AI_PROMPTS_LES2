@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מבחן התאמה למקצוע</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="board">
+    <header class="board__head">
+      <span class="tag">PROFESSION.FIT</span>
+      <h1>מבחן התאמה למקצוע</h1>
+    </header>
+
+    <!-- מסך פתיחה: הסבר ושאלה לדוגמה (בהשראת מבחן תיל) -->
+    <section id="screen-intro" class="card screen" aria-labelledby="intro-title">
+      <p class="mono-label">00 / הנחיות</p>
+      <h2 id="intro-title">לפני שמתחילות</h2>
+      <ul class="rules">
+        <li>יוצגו לך <strong id="intro-count">4</strong> שאלות, אחת בכל מסך.</li>
+        <li>על כל שאלה עונים <strong>כן</strong> או <strong>לא</strong>.</li>
+        <li>בסוף תקבלי את המקצוע שהכי מתאים לך.</li>
+      </ul>
+      <div class="example">
+        <p class="mono-label">שאלה לדוגמה</p>
+        <p id="example-text" class="example__q"></p>
+        <p id="example-explanation" class="example__note"></p>
+      </div>
+      <button id="btn-start" class="btn btn--primary" type="button">להתחלת המבחן</button>
+    </section>
+
+    <!-- מסך שאלה -->
+    <section id="screen-question" class="card screen" hidden aria-live="polite">
+      <div class="progress" id="progress" aria-hidden="true"></div>
+      <p class="mono-label" id="q-label">Q.01 / 04</p>
+      <h2 id="q-text" class="question"></h2>
+      <div class="answers">
+        <button class="tile tile--yes" type="button" data-answer="yes">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+          <span>כן</span>
+        </button>
+        <button class="tile tile--no" type="button" data-answer="no">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          <span>לא</span>
+        </button>
+      </div>
+      <button id="btn-back" class="btn btn--ghost" type="button">→ לשאלה הקודמת</button>
+    </section>
+
+    <!-- מסך תוצאה -->
+    <section id="screen-result" class="card screen" hidden aria-live="polite">
+      <p class="mono-label">RESULT</p>
+      <div id="result-main"></div>
+      <ol id="result-list" class="scores"></ol>
+      <button id="btn-restart" class="btn btn--primary" type="button">למבחן מחדש</button>
+    </section>
+
+    <!-- הודעת שגיאה אם קובץ ה-JSON לא נטען -->
+    <section id="screen-error" class="card screen" hidden>
+      <h2>לא הצלחנו לטעון את השאלות</h2>
+      <p>יש להריץ את הפרויקט דרך שרת (למשל Live Server ב-VS Code או GitHub Pages) ולא בפתיחה ישירה של הקובץ.</p>
+    </section>
+  </main>
+
+  <footer class="credit">SARA.CODE</footer>
+  <script src="app.js"></script>
+</body>
+</html>
