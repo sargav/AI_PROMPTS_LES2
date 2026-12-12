@@ -1,0 +1,35 @@
+{
+  "professions": [
+    { "id": "developer",  "name": "מפתחת תוכנה", "description": "כתיבת קוד, בניית אתרים ואפליקציות ופתרון בעיות לוגיות." },
+    { "id": "accountant", "name": "רואת חשבון",  "description": "עבודה עם מספרים, דוחות כספיים, מיסים וסדר." },
+    { "id": "designer",   "name": "גרפיקאית",    "description": "עיצוב חזותי: לוגואים, פרסומות, אתרים וחומרי מיתוג." },
+    { "id": "teacher",    "name": "מורה",        "description": "הוראה, הסבר והדרכה של תלמידות וליווי שלהן." },
+    { "id": "architect",  "name": "אדריכלית",    "description": "תכנון מבנים וחללים, שילוב של יצירתיות וחישוב." }
+  ],
+  "example": {
+    "text": "האם את אוהבת לפתור בעיות מורכבות?",
+    "explanation": "אם תעני \"כן\" – כל מקצוע יקבל את הנקודות שהוגדרו לו בשאלה הזו. אם תעני \"לא\" – לא יתווספו נקודות."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "text": "האם את אוהבת לפתור בעיות מורכבות?",
+      "weights": { "developer": 7, "accountant": 5, "designer": 3, "teacher": 3, "architect": 6 }
+    },
+    {
+      "id": 2,
+      "text": "האם את נהנית לעצב וליצור דברים?",
+      "weights": { "developer": 2, "accountant": 1, "designer": 8, "teacher": 3, "architect": 8 }
+    },
+    {
+      "id": 3,
+      "text": "האם את אוהבת לעבוד עם מספרים וחישובים?",
+      "weights": { "developer": 5, "accountant": 9, "designer": 1, "teacher": 3, "architect": 6 }
+    },
+    {
+      "id": 4,
+      "text": "האם את נהנית להסביר וללמד אחרות?",
+      "weights": { "developer": 2, "accountant": 2, "designer": 2, "teacher": 9, "architect": 3 }
+    }
+  ]
+}
